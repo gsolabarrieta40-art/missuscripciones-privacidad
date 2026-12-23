@@ -1,5 +1,3 @@
-# missuscripciones-privacidad
-
 # Política de privacidad de MisSuscripciones
 
 **Última actualización: 23 de diciembre de 2026**
